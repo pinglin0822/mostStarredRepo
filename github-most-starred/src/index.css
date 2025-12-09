@@ -1,0 +1,16 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.repo-item {
+  border: 1px solid #ddd;
+  border-bottom: none;
+}
+
+@media (max-width: 600px) {
+  .repo-item {
+    border-left: none;
+    border-right: none;
+  }
+}
